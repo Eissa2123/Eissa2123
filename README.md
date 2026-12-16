@@ -1,34 +1,27 @@
 # Hi, I'm Eissa Ba-Awaidhan 👋
 
-Frontend-focused developer building business systems, dashboards, admin panels, and automation-friendly web interfaces.
+**MIS Specialist & Business Systems Developer** with 12+ years of experience building internal systems, dashboards, and automation tools that real teams run their daily work on.
 
-🌐 **[Visit My Portfolio](https://eissa-portfolio.vercel.app/)** | 📍 Based in Jeddah, Saudi Arabia
+🌐 **[Visit My Portfolio](https://eissa-portfolio.vercel.app/)** | 💼 [LinkedIn](https://www.linkedin.com/in/eissa-ba-awaidhan-53468a1a3/) | 📍 Jeddah, Saudi Arabia
 
 ---
 
 ## 🚀 What I Do
-- Build structured and user-focused web interfaces
-- Create dashboards and reporting experiences
-- Design internal tools and admin panels
-- Support business workflows with practical automation solutions
+- Build internal business systems: ticketing, accounting & admin, client portals, purchase requests
+- Design dashboards and reporting that turn operational data into decisions
+- Automate business workflows, including AI-powered tools with approval flows and audit trails
+- Ship Flutter mobile apps and bilingual (Arabic/English) web interfaces
+
+> Most of my production work lives in private repositories for companies and clients. The public repositories here are case studies, UI work, and demos that show how I build.
 
 ---
 
 ## 🎯 Core Areas
-- Frontend Development
-- Flutter / Dart
-- HTML / CSS / JavaScript
-- Tailwind CSS
+- Business Systems & Internal Tools
 - Dashboards & Reporting
-- Business Systems UI
-- Process Automation
-
-## 🔌 Additional Exposure
-- FastAPI project structure
-- Backend integration
-- Database-connected interfaces
-- Admin-side workflows
-- Content management dashboards
+- Process Automation & AI Workflows
+- Flutter / Dart
+- Frontend Development (HTML / CSS / JavaScript / Tailwind CSS)
 
 ---
 
@@ -43,27 +36,32 @@ Frontend-focused developer building business systems, dashboards, admin panels, 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 ### ⚙️ Backend & Automation
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
 ---
 
 ## 📌 Featured Work
-* **[Accounting & Administrative System Case Study](https://github.com/Eissa2123/REPO_NAME_1)**  
-  *Brief description of the dashboard, optimization results, or core feature.*
-* **[Bilingual Corporate Website & Admin Dashboard Case Study](https://github.com/Eissa2123/REPO_NAME_2)**  
-  *Brief description of the UI features, localization approach, or state management.*
+* **[Accounting & Administrative System Case Study](https://github.com/Eissa2123/Accounting-Admin-System)**
+  Responsive accounting and administrative system covering login, dashboard, invoices, settings, and mobile support.
+* **[Bilingual Corporate Website & Admin Dashboard](https://github.com/Eissa2123/Bilingual-Corporate-Website-Admin)**
+  Arabic/English corporate website with an admin dashboard for structured content and project management.
+* **[Support Tickets Analytics Dashboard](https://github.com/Eissa2123/support-tickets-analytics-ui)**
+  Front-end dashboard turning ticket data into team performance, workload, and resolution-speed insights.
+* **[RAWA Concept Landing Page](https://github.com/Eissa2123/RAWA-Concept-Landing-Page)** — [Live Demo](https://eissa2123.github.io/RAWA-Concept-Landing-Page/)
+  Finance-focused landing page designed for clarity and reporting visibility.
+* **[Flutter Settings Redesign](https://github.com/Eissa2123/flutter-settings-redesign)**
+  Modern Flutter settings screen with custom components, light/dark themes, and GetX state management.
 
 ---
 
 ## 🌐 Connect
+- [Portfolio](https://eissa-portfolio.vercel.app/)
 - [LinkedIn](https://www.linkedin.com/in/eissa-ba-awaidhan-53468a1a3/)
 
-
-
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 ![](https://streak-stats.demolab.com/?user=Eissa2123&theme=default&hide_border=false)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Eissa2123&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-
