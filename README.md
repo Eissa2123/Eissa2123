@@ -1,6 +1,6 @@
 # Eissa Ba-Awaidhan
 
-**MIS Specialist & Business Systems Developer** with 12+ years of experience building internal systems, dashboards, and automation tools that real teams run their daily work on.
+**Full-Stack Developer** with 12+ years of experience building internal systems, dashboards, and automation tools that real teams run their daily work on.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-eissa--portfolio.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://eissa-portfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eissa%20Ba--Awaidhan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eissa-ba-awaidhan-53468a1a3/)
@@ -27,7 +27,7 @@
 
 ## Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,html,css,js,tailwind,python,fastapi,php,sqlite)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=flutter,dart,html,css,js,tailwind,python,fastapi,php,sqlite,postgres,supabase)](https://skillicons.dev)
 
 ## Featured Work
 
